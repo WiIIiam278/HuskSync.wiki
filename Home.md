@@ -2,6 +2,8 @@
 
 # HuskSync Wiki
 
+> **Reminder:** HuskSync is a premium resource and these docs are for the benefit of customers. If you're a customer and have a question, please get in touch via our Discord support where we can verify your purchase.
+
 Welcome to the HuskSync Wiki, the documentation and help pages for the modern, cross-server player data synchronisation system by William278.
 
 ## Browse the Wiki 
@@ -13,5 +15,9 @@ Welcome to the HuskSync Wiki, the documentation and help pages for the modern, c
 * 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
 
 ### Setup
-* 📚 [[Setup]]    
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)      
+* 📚 [[Setup]]
+* 🖥️ [Commands & Permissions](Commands-&-Permissions)
+* [[Troubleshooting]]
+
+### Developers
+* [[API]]
