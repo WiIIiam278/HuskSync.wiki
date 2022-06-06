@@ -1,10 +1,9 @@
-## Setup
-### Requirements
+## Requirements
 * A BungeeCord or Velocity-based proxy server
 * A Spigot-based game server
 * A Redis server
 
-### Installation
+## Installation
 1. Install HuskSync in the `/plugins/` folder of both your Spigot and Proxy servers.
 2. Start your servers, then stop them again to allow the configuration files to generate.  
 3. Navigate to the generated `config.yml` files on your Spigot server and Proxy (located in `/plugins/HuskSync/`) and fill in the credentials of your redis server. 
@@ -12,7 +11,7 @@
    3. By default, everything except player locations are synchronised. If you would like to change what gets synchronised, you can do this by editing the `config.yml` files of each Spigot server.
 4. Once you have finished setting everything up, make sure to restart all of your servers and proxy server. Then, log in and data should be synchronised!
 
-### Migration from MySQLPlayerDataBridge
+## Migration from MySQLPlayerDataBridge
 HuskSync supports the migration of player data from [MySQLPlayerDataBridge](https://www.spigotmc.org/resources/mysql-player-data-bridge.8117/). Please note that HuskSync is not compatible with MySQLPlayerInventoryBridge, as that has a different system for data handling.
 
 To migrate from MySQLPLayerDataBridge, you need a Proxy server with HuskSync installed and one Spigot server with both HuskSync and MySQLPlayerDataBridge installed. To migrate:
