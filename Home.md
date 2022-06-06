@@ -17,7 +17,7 @@ Welcome to the HuskSync Wiki, the documentation and help pages for the modern, c
 ### Setup
 * 📚 [[Setup]]
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
-* [[Troubleshooting]]
+* 🔗 [[Troubleshooting]]
 
 ### Developers
-* [[API]]
+* 📦 [[API]]
