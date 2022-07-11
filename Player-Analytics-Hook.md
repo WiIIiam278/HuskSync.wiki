@@ -2,7 +2,7 @@
 # Player Analytics (Plan) Hook
 HuskSync supports displaying information on your Player Analytics (Plan) web panel about the plugin.
 
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/plan-hook.png)](#)
+[![Plan hook screenshots](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/plan-hook.png)](#)
 
 ## Requirements
 - HuskSync v2.0+
