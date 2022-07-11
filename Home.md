@@ -11,8 +11,8 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
 * 🟩 [[Player Analytics Hook]]
 * 📦 [[API]]
+  * [[UserData API]]
   * [[API Events]]
-  * [[API Examples]]
 
 ## Links
 * 📂 [Buy HuskSync](https://www.spigotmc.org/resources/husksync.97144/)
