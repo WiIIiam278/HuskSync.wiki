@@ -1,5 +1,5 @@
 [![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# UserData API v2
+# UserData API
 
 HuskSync provides an API for fetching and retrieving `UserData`; a snapshot of a user's synchronization.
 
