@@ -7,7 +7,7 @@
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
 * 🟩 [[Player Analytics Hook]]
 * 📦 [[API]]
-  * [[API Events]]
+  * [[UserData API]]
   * [[API Examples]]
 
 ## Links
