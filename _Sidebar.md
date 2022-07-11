@@ -17,4 +17,6 @@
   * 🛒 [Songoda](https://songoda.com/marketplace/product/husksync-a-modern-cross-server-player-data-synchronization-system.758)
 * 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)
 ---
-&copy; [William278](https://william278.net/), 2022. All rights reserved. [Back to home&hellip;](Home)
+&copy; [William278](https://william278.net/), 2022. All rights reserved. 
+
+[Back to home&hellip;](Home)
