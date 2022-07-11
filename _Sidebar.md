@@ -8,7 +8,7 @@
 * 🟩 [[Player Analytics Hook]]
 * 📦 [[API]]
   * [[UserData API]]
-  * [[API Examples]]
+  * [[API Events]]
 
 ## Links
 * 📂 [Buy HuskSync](https://www.spigotmc.org/resources/husksync.97144/)
