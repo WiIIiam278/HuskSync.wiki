@@ -9,7 +9,7 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
-* 🟩 [[Player Analytics Hook]]
+* 🟩 [[Plan Hook]]
 * 📦 [[API]]
   * [[UserData API]]
   * [[API Events]]

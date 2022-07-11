@@ -5,7 +5,7 @@
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
-* 🟩 [[Player Analytics Hook]]
+* 🟩 [[Plan Hook]]
 * 📦 [[API]]
   * [[UserData API]]
   * [[API Events]]
