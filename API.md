@@ -1,79 +1,75 @@
-HuskSync has an API for Bukkit providing events that fire when synchronisation takes place as well as a method to access and deserialize player data on demand. There is no API for the proxy side currently.
+# HuskSync API v2
+ ![](https://jitpack.io/v/WiIIiam278/HuskSync.svg)
 
-HuskSync's API is available on [JitPack](https://jitpack.io/#net.william278/HuskSync/Tag). You can view the [HuskSync JavaDocs here](https://javadoc.jitpack.io/net/william278/HuskSync/latest/javadoc/index.html). You should only use stuff in the `husksync.bukkit.api` and `husksync.bukkit.data` packages (as well as the PlayerData class located in the `husksync` root package.
+The HuskSync API provides methods for retrieving and updating user data, as well as a number of events for tracking when user data is synced and saved. 
 
-## Including the API in your project
-With Maven, add the repository to your pom.xml:
+The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskSync). Please note that the HuskSync v1 API is not compatible.
+
+## Table of contents
+1. Adding the API to your project
+2. Adding HuskSync as a dependency
+3. Next steps
+
+## API Setup
+### 1.1 Setup with Maven
+<details>
+<summary>Maven setup information</summary>
+
+- Add the repository to your `pom.xml` as per below.
 ```xml
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 ```
-Then, add the dependency. Replace `version` with the latest version of HuskSync: [![](https://jitpack.io/v/WiIIiam278/HuskSync.svg)](https://jitpack.io/#net.william278/HuskSync)
+- Add the dependency to your `pom.xml` as per below. Replace `version` with the latest version of HuskSync.
 ```xml
-	<dependency>
-            <groupId>net.william278</groupId>
-            <artifactId>HuskSync</artifactId>
-            <version>version</version>
-            <scope>provided</scope>
-	</dependency>
+<dependency>
+    <groupId>net.william278</groupId>
+    <artifactId>HuskSync</artifactId>
+    <version>version</version>
+    <scope>provided</scope>
+</dependency>
 ```
+</details>
 
-Or, with Gradle, add the dependency like so to your build.gradle:
-```
-	allprojects {
-		repositories {
-			...
-			maven { url 'https://jitpack.io' }
-		}
+### 1.2 Setup with Gradle
+<details>
+<summary>Gradle setup information</summary>
+
+- Add the dependency like so to your `build.gradle`:
+```groovy
+allprojects {
+	repositories {
+		maven { url 'https://jitpack.io' }
 	}
-```
-Then add the dependency as follows. Replace `version` with the latest version of HuskSync: [![](https://jitpack.io/v/net.william278/HuskSync.svg)](https://jitpack.io/#net.william278/HuskSync)
-```
-    dependencies {
-	    compileOnly 'net.william278:HuskSync:version'
-	}
-```
-
-## API Events
-* **SyncCompleteEvent** - Fires when a player's data has finished synchronising. Use #getData to get the PlayerData being set.
-* **SyncEvent** - Fires just before a player's data is synchronised. Can be cancelled. Use #getData to get the PlayerData being set, and #setData to set it.
-
-## Examples
-### Fetching player data on demand
-To fetch PlayerData from a UUID as you need it, create an instance of the HuskSyncAPI class and use the `#getPlayerData` method. Note that data returned in this method is only the data from the central cache. That is to say, if the player is online, the data returned in this way will not necessarily be the same as the player's actual current data.
-```java
-HuskSyncAPI huskSyncApi = HuskSyncAPI.getInstance();
-try {
-    CompletableFuture<PlayerData> playerDataCompletableFuture = huskSyncApi.getPlayerData(playerUUID);
-    // thenAccept blocks the thread until HuskSync has grabbed the data, so you may wish to run this asynchronously (e.g. Bukkit.getScheduler().runTaskAsynchronously(plugin, () -> {});.
-    playerDataCompletableFuture.thenAccept(playerData -> {
-        // You now have a PlayerData object which you can get serialized data from and deserialize with the DataSerializer static methods 
-    });
-} catch (IOException e) {
-    Bukkit.getLogger().severe("An error occurred fetching player data!");
 }
 ```
-
-### Getting ItemStacks and usable data from PlayerData
-Use the static methods provided in the [DataSerializer class](https://javadoc.jitpack.io/net.william278/HuskSync/latest/javadoc/net/william278/husksync/bukkit/data/DataSerializer.html). For instance, to get a player's inventory as an `ItemStack[]` from a `PlayerData` object.
-```java
-ItemStack[] inventoryItems = DataSerializer.serializeInventory(playerData.getSerializedInventory());
-ItemStack[] enderChestItems = DataSerializer.serializeInventory(playerData.getSerializedEnderChest());
-```
-
-### Updating PlayerData
-You can then update PlayerData back to the central cache using the `HuskSyncAPI#updatePlayerData(playerData)` method. For example:
-```java
-// Update a value in the player data object
-playerData.setHealth(20);
-try {
-    // Update the player data to the cache
-    huskSyncApi.updatePlayerData(playerData);
-} catch (IOException e) {
-    Bukkit.getLogger().severe("An error occurred updating player data!");
+- Add the dependency as per below. Replace `version` with the latest version of HuskSync.
+(https://jitpack.io/#net.william278/HuskSync)
+```groovy
+dependencies {
+    compileOnly 'net.william278:HuskSync:version'
 }
 ```
+</details>
+
+### 2. Adding HuskSync as a dependency
+- Add HuskSync to your `softdepend` (if you want to optionally use HuskSync) or `depend` (if your plugin relies on HuskSync) section in `plugin.yml` of your project.
+
+```yml
+name: MyPlugin
+version: 1.0
+main: net.william278.myplugin.MyPlugin
+author: William278
+description: 'A plugin that hooks with the HuskSync API!'
+softdepend: # Or, use 'depend' here
+  - HuskSync
+```
+
+### 3. Next steps
+Now that you've got everything ready, you can start doing stuff with the HuskSync API!
+- [[UserData API]]
+- [[API Events]]
