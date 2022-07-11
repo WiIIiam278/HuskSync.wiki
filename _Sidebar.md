@@ -2,6 +2,8 @@
 * 📚 [[Setup]]
 * 🔗 [[Troubleshooting]]
 * 📄 [[Localisation]]
+* ↪️ [[Legacy Migration]]
+* ✨	[[MPDB Migration]]
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)

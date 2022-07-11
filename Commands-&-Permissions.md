@@ -1,13 +1,20 @@
-Commands are handled by the proxy server, rather than each spigot server. Some will only work on Spigot servers with HuskSync installed. Please remember that you will need a Proxy permission plugin (e.g. LuckPermsBungee) to set permissions for proxy commands.
+[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
+# Commands
 
-| Command                               | Description                          | Permission                     |
-|---------------------------------------|--------------------------------------|--------------------------------|
-| `/husksync about`                     | View plugin information              | _None_                         |
-| `/husksync update`                    | Check if an update is available      | `husksync.command.admin`       |
-| `/husksync status`                    | View system status information       | `husksync.command.admin`       |
-| `/husksync reload`                    | Reload config & message files        | `husksync.command.admin`       |
-| `/husksync invsee <player> [cluster]` | View an offline player's inventory   | `husksync.command.inventory`   |
-| `/husksync echest <player> [cluster]` | View an offline player's ender chest | `husksync.command.ender_chest` |
-| `/husksync migrate [args]           ` | Migrate data from MPDB               | _Console-only_                 |
+This page contains a table of HuskSync commands and their permission
 
-Note that `/husksync invsee` and `/husksync echest` can only view the inventories of logged off players.
+| Command                                       | Description                          | Permission                           |
+|-----------------------------------------------|--------------------------------------|--------------------------------------|
+| `/husksync`                                   | Use `/husksync` subcommands          | `husksync.command.husksync`          |
+| `/husksync info`                              | View plugin information              | `husksync.command.husksync info`     |
+| `/husksync reload`                            | Reload config & message files        | `husksync.command.husksync.reload`   |
+| `/husksync update`                            | Check if an update is available      | `husksync.command.husksync.update`   |
+| `/husksync migrate <migrator> [args]`         | Migrate user data                    | _Console-only_                       |
+| `/userdata view <username> [version_uuid]`    | View a snapshot of user data         | `husksync.command.userdata`          |
+| `/userdata restore <username> <version_uuid>` | Restore a snapshot of user data      | `husksync.command.userdata.manage`   |
+| `/userdata delete <username> <version_uuid>`  | Delete a snapshot of user data       | `husksync.command.userdata.manage`   |
+| `/userdata pin <username> <version_uuid>`     | Pin a snapshot of user data          | `husksync.command.userdata.manage`   |
+| `/inventory <username> [version_uuid]`        | View a user's inventory contents     | `husksync.command.inventory`&dagger; |
+| `/enderchest <username> [version_uuid]`       | View a user's ender chest contents   | `husksync.command.enderchest`&dagger;|
+
+&dagger; The respective `husksync.command.inventory.edit` and `husksync.command.enderchest.edit` permission node is required to be able to edit a user's inventory/ender chest using the interface.

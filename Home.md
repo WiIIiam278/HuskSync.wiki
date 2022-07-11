@@ -6,6 +6,8 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 * 📚 [[Setup]]
 * 🔗 [[Troubleshooting]]
 * 📄 [[Localisation]]
+* ↪️ [[Legacy Migration]]
+* ✨	[[MPDB Migration]]
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
