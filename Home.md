@@ -18,6 +18,7 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
   * [[API Events]]
 
 ## Links
+* 💻 [GitHub](https://github.com/WiIIiam278/HuskSync)
 * 📂 [Buy HuskSync](https://www.spigotmc.org/resources/husksync.97144/)
   * 🛒 [Spigot](https://www.spigotmc.org/resources/husksync.97144/)
   * 🛒 [Polymart](https://polymart.org/resource/husksync.1634)
