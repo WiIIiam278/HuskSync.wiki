@@ -1,6 +1,6 @@
 [![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
 # Player Analytics (Plan) Hook
-HuskSync supports displaying information on your Player Analytics (Plan) web panel about the plugin.
+HuskSync supports displaying information about user data on your Player Analytics (Plan) web panel.
 
 [![Plan hook screenshots](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/plan-hook.png)](#)
 
