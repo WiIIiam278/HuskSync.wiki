@@ -11,7 +11,7 @@ The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskSync
 2. Adding HuskSync as a dependency
 3. Next steps
 
-## API Setup
+## API Introduction
 ### 1.1 Setup with Maven
 <details>
 <summary>Maven setup information</summary>
