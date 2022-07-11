@@ -5,13 +5,13 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 ## Guides
 * 📚 [[Setup]]
 * 🔗 [[Troubleshooting]]
-* 📄 [[Localisation]]
-* ↪️ [[Legacy Migration]]
+* ↪️ [[Data Rotation]]
+* ↗️ [[Legacy Migration]]
 * ✨	[[MPDB Migration]]
 * ❓ [[FAQs]]
 
 ## Documentation
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)
+* 🖥️ [[Commands]]
 * 🟩 [[Plan Hook]]
 * 📦 [[API]]
   * [[UserData API]]
