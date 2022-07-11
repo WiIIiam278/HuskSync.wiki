@@ -4,6 +4,7 @@
 * 📄 [[Localisation]]
 * ↪️ [[Legacy Migration]]
 * ✨	[[MPDB Migration]]
+* ❓ [[FAQs]]
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)
