@@ -13,6 +13,7 @@ This page assumes you've read the [[API]] introduction and have imported the Hus
 5. Getting a user's data
 6. Getting a user's data
 7. Getting a user's inventory contents
+8. Updating a user's data
 
 ## 1. Creating a class to interface with the API
 - Unless your plugin completely relies on HuskSync, you shouldn't put HuskSync API calls into your main class, otherwise if HuskSync is not installed you'll encounter `ClassNotFoundException`s
@@ -206,7 +207,7 @@ private void printEnderChestItems(User user) {
 </details>
 
 
-## 7. Updating a user's data
+## 8. Updating a user's data
 - You can use `HuskSyncAPI#setUserData(user, userData)` to set a user's modified data to the database.
 - If you need to modify user data every time it's updated, you may want to look at listening to one of HuskSync's provided events instead.
 - You can use `HuskSyncAPI#serializeItemStackArray(itemStack[])` to serialize an array of ItemStacks into Base 64.
