@@ -5,6 +5,7 @@
 The HuskSync API provides methods for retrieving and updating user data, as well as a number of events for tracking when user data is synced and saved. 
 
 The API is distributed via [JitPack](https://jitpack.io/#net.william278/HuskSync). Please note that the HuskSync v1 API is not compatible.
+(Some) javadocs are also available to view on Jitpack [here](https://javadoc.jitpack.io/net/william278/HuskSync/latest/javadoc/).
 
 ## Table of contents
 1. Adding the API to your project
