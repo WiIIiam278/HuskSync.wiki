@@ -49,7 +49,7 @@ allprojects {
 }
 ```
 - Add the dependency as per below. Replace `version` with the latest version of HuskSync.
-(https://jitpack.io/#net.william278/HuskSync)
+
 ```groovy
 dependencies {
     compileOnly 'net.william278:HuskSync:version'
