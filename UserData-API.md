@@ -226,7 +226,7 @@ public class HuskSyncAPIHook {
                 statusData.health = 20;
     
                 // This returns a CompletableFuture<Void> that will invoke #thenRun() when it has completed
-                huskSyncAPI.updateUserData(user, data).thenRun(() -> {
+                huskSyncAPI.setUserData(user, data).thenRun(() -> {
                     System.out.println("Healed " + user.username + "!");
                 });
             }
