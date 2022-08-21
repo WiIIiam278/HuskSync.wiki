@@ -16,6 +16,17 @@ When a user changes servers, in addition to data being saved to MySQL, it is als
 
 This approach is able to dramatically improve both synchronisation performance and reliability. A few other techniques are used to optimize this process, such as comrpessing the serialized user data json using Snappy.
 
+### Why doesn't HuskSync sync player economy balances / support Vault?
+This is a very common request, but there's a good reason why HuskSync does not support this.
+
+The Vault API is designed to be a central "Vault" for storing user data. It's the role of economy plugins that *implement* vault to handle the data storage -- and, by extension, synchronization cross-server. Plugins that *hook into* Vault then expect to be able to use the Vault API to get the player's latest economy balance and data.
+
+Plugins such as MySQLPlayerDataBridge that support synchronizing Vault *hook into* Vault and as a result can violate this expectation -- plugins that expect Vault to return the latest user data no longer can. As a result, plugins like MySQLPlayerDataBridge have to provide lots of manual hooks and tweaks for individual plugins to ensure compatibility. 
+
+This causes all sorts of compatibility issues with unsupported plugins and increases plugin size and update workload.
+
+As a result, I recommend using an economy plugin (that directly *implements* the Vault API), that works cross-server. XConomy is a popular choice for this, which I have personally had a good experience with in the past.
+
 ### Is this better than MySQLPlayerDataBridge?
 I can't provide an unbiased answer to this question! What I can say is that your mileage may vary. The performance improvements offered by HuskSync's synchronisation method will depend on your network environment and the economies of scale that come with your player count.
 
