@@ -7,7 +7,7 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 * 🔗 [[Troubleshooting]]
 * ↪️ [[Data Rotation]]
 * ↗️ [[Legacy Migration]]
-* ✨	[[MPDB Migration]]
+* ✨ [[MPDB Migration]]
 * ❓ [[FAQs]]
 
 ## Documentation
