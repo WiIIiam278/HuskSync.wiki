@@ -3,7 +3,7 @@
 * 🔗 [[Troubleshooting]]
 * ↪️ [[Data Rotation]]
 * ↗️ [[Legacy Migration]]
-* ✨	[[MPDB Migration]]
+* ✨ [[MPDB Migration]]
 * ❓ [[FAQs]]
 
 ## Documentation
