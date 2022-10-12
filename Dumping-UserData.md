@@ -18,6 +18,7 @@ The name of the generated .json file will match the following format: `<username
 
 <details>
 <summary>Example output file: William278_2022-10-12_21-46-37_disconnect_f7719f5c.json</summary>
+
 ```json
 {
   "status": {
