@@ -99,15 +99,17 @@ public class HuskSyncAPIHook {
 
 ## 6. Getting a user's data
 - With a `User` object, we can now call `HuskSyncAPI#getUserData()` to fetch their latest data
-- The `UserData` object contains eight data elements:
-    - `UserData#getStatusData();` - The user's status (health, hunger, saturation, exp, game mode, etc)
-    - `UserData#getInventoryData();` - The user's inventory contents. Contains a Base 64 serialized `ItemStack` array.
-    - `UserData#getEnderChestData();` - The user's ender chest contents. Contains a Base 64 serialized `ItemStack` array.
-    - `UserData#getPotionEffectData();` - The user's active potion effects. Contains a Base 64 serialized `PotionEffect` array.
-    - `UserData#getAdvancementData();` - List of a user's advancements and mapped awarded criteria
-    - `UserData#getStatisticData();` - The user's statistics data containing four categories (untyped, items, blocks and entities)
-    - `UserData#getLocationData();` - The user's location data, for servers that have location syncing turned on.
-    - `UserData#getPersistentDataContainerData();` - The user's peristent data container, containing a map of keys to strings
+- The `UserData` object contains eight data "modules", each holding certain parts of information. 
+- UserData does not have to contain any single data "module"; the modules contained in a given UserData object when user data is saved by the plugin are determined by the plugin config settings. 
+- You can fetch each module, which returns wrapped in an optional (empty if not present in the UserData object), via:
+    - `UserData#getStatus();` - The user's status (health, hunger, saturation, exp, game mode, etc)
+    - `UserData#getInventory();` - The user's inventory contents. Contains a Base 64 serialized `ItemStack` array.
+    - `UserData#getEnderChest();` - The user's ender chest contents. Contains a Base 64 serialized `ItemStack` array.
+    - `UserData#getPotionEffects();` - The user's active potion effects. Contains a Base 64 serialized `PotionEffect` array.
+    - `UserData#getAdvancements();` - List of a user's advancements and mapped awarded criteria
+    - `UserData#getStatistics();` - The user's statistics data containing four categories (untyped, items, blocks and entities)
+    - `UserData#getLocation();` - The user's location data, for servers that have location syncing turned on.
+    - `UserData#getPersistentDataContainer();` - The user's peristent data container, containing a map of keys to strings
 
 ```java
 public class HuskSyncAPIHook {
@@ -128,9 +130,11 @@ public class HuskSyncAPIHook {
         huskSyncAPI.getUserData(user).thenAccept(optionalUserData -> {
             if (optionalUserData.isPresent()) {
                 // Get the StatusData from the UserData object
-                StatusData statusData = optionalUserData.get().getStatusData();
-                // Print the health from the fields
-                System.out.println(user.username + "'s health: " + statusData.health + "/" + statusData.maxHealth);
+                Optional<StatusData> statusData = optionalUserData.get().getStatus();
+                // Print the health from the fields, if the user has a status object
+                statusData.ifPresent(status -> {
+                    System.out.println(user.username + "'s health: " + status.health + "/" + status.maxHealth);
+                });
             }
         });
     }
@@ -142,7 +146,7 @@ public class HuskSyncAPIHook {
 - The API provides methods for deserialzing `ItemData` used to hold Base 64 serialized inventory and ender chest `ItemStack` array contents into actual `ItemStack` array data.
 - For deserialziing inventories, use `HuskSyncAPI#deserializeInventory(serializedItems)`
 - For deserialziing ender chests, use `HuskSyncAPI#deserializeItemStackArray(serializedItems)`
-- Alternatively, the `HuskSyncAPI#getPlayerInventory(user)` and `HuskSyncAPI#getPlayerEnderChest(user)` methods will do this for you nice and easily.
+- Alternatively, the `HuskSyncAPI#getPlayerInventory(user)` and `HuskSyncAPI#getPlayerEnderChest(user)` methods will do this for you nice and easily. Note though if the last UserData module does not contain UserData, the ItemData returned here will be representative of an empty ItemStack array.
 - Serialization and deserialization methods are also available for Potion Effects.
 
 ```java
@@ -153,9 +157,13 @@ public class HuskSyncAPIHook {
     private void printInventoryItems(User user) {
         huskSyncAPI.getUserData(user).thenAccept(optionalUserData -> {
             if (optionalUserData.isPresent()) {
-                // Get the ItemData
-                ItemData inventoryData = optionalUserData.get().getInventoryData();
-            
+                // Get the ItemData and make sure it's present
+                Optional<ItemData> inventoryDataOptional = optionalUserData.get().getInventory();
+                if (inventoryDataOptional.isEmpty) {
+                    return;
+                }
+                ItemData inventoryData = inventoryDataOptional.get();
+
                 // Get the ItemStack[] array as a BukkitInventoryMap.
                 // This returns a future, but we're using #join() to block the thread until it's done
                 BukkitInventoryMap inventory = huskSyncAPI.deserializeInventory(inventoryData.serializedItems).join();
@@ -222,7 +230,8 @@ public class HuskSyncAPIHook {
         huskSyncAPI.getUserData(user).thenAccept(optionalUserData -> {
             if (optionalUserData.isPresent()) {
                 UserData data = optionalUserData.get();
-                StatusData statusData = data.getStatusData();            
+                Optional<StatusData> statusDataOptional = data.getStatus();
+                StatusData statusData = statusDataOptional.get();            
                 statusData.health = 20;
     
                 // This returns a CompletableFuture<Void> that will invoke #thenRun() when it has completed
