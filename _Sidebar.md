@@ -11,8 +11,8 @@
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
 * 📦 [[API]]
-  * [[UserData API]]
-  * [[API Events]]
+  * 📝 [[UserData API]]
+  * ❗ [[API Events]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskSync)
