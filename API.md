@@ -61,7 +61,7 @@ dependencies {
 ### 2. Adding HuskSync as a dependency
 - Add HuskSync to your `softdepend` (if you want to optionally use HuskSync) or `depend` (if your plugin relies on HuskSync) section in `plugin.yml` of your project.
 
-```yml
+```yaml
 name: MyPlugin
 version: 1.0
 main: net.william278.myplugin.MyPlugin
