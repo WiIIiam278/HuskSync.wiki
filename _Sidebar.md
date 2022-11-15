@@ -4,6 +4,7 @@
 * ↪️ [[Data Rotation]]
 * ↗️ [[Legacy Migration]]
 * ✨ [[MPDB Migration]]
+* 🎏 [[Translations]]
 * ❓ [[FAQs]]
 
 ## Documentation
