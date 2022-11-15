@@ -16,8 +16,8 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 * ☂️ [[Dumping UserData]]
 * 📋 [[Event Priorities]]
 * 📦 [[API]]
-  * [[UserData API]]
-  * [[API Events]]
+  * 📝 [[UserData API]]
+  * ❗ [[API Events]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskSync)
