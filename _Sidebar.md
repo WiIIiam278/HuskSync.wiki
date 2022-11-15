@@ -10,6 +10,7 @@
 * 🖥️ [[Commands]]
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
+* 📋 [[Event Priorities]]
 * 📦 [[API]]
   * 📝 [[UserData API]]
   * ❗ [[API Events]]
