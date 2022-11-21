@@ -1,6 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Commands
-
 This page contains a table of HuskSync commands and their required permission nodes.
 
 | Command                                       | Description                          | Permission                           |

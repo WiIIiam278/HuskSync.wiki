@@ -1,6 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Event Priority Configuration
-
 If you make use of plugins that perform logic with player items or statuses on the quit, join or death events, such as combat logging plugins, you may encounter issues with HuskSync caused by the event execution order.
 
 In the case of combat logging plugins, this can mean that HuskSync is listening to the event called when a player dies, joins or leaves before the combat logger can kill the player and handle their items. In other words, the player will be brought back to life and synchronized as though they didn't die, even though. This can lead to item duplication.

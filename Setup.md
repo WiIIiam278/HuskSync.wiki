@@ -1,5 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Setup Guide
 This will walk you through installing HuskSync on your network of Spigot servers.
 
 ## Requirements

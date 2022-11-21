@@ -1,5 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Troubleshooting
 This page contains a number of common issues and how you can troubleshoot and resolve them.
 
 ## Topics

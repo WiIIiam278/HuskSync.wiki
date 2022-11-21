@@ -1,5 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Legacy Migration
 This guide will walk you through how to upgrade from HuskSync v1.4.x to HuskSync 2.x.
 
 ## Requirements

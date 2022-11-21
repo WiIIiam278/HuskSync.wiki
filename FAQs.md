@@ -1,6 +1,3 @@
-[![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# Frequently Asked Questions
-
 This page addresses a number of frequently asked questions about the plugin.
 
 ## FAQs

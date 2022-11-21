@@ -1,6 +1,6 @@
 [![HuskSync banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
 # HuskSync API v2
- ![](https://jitpack.io/v/WiIIiam278/HuskSync.svg)
+![](https://jitpack.io/v/WiIIiam278/HuskSync.svg)
 
 The HuskSync API provides methods for retrieving and updating user data, as well as a number of events for tracking when user data is synced and saved. 
 
