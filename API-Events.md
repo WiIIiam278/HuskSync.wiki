@@ -5,6 +5,6 @@ Consult the Javadocs for more information -- and don't forget to register your l
 ## List of API Events
 | Bukkit Event class        | Cancellable | Description                                                                                |
 |---------------------------|:-----------:|--------------------------------------------------------------------------------------------|
-| `BukkitDataSaveEvent`     |      ✅     | Called when player data snapshit is created, saved and cached due to a DataSaveCause       |
+| `BukkitDataSaveEvent`     |      ✅     | Called when player data snapshot is created, saved and cached due to a DataSaveCause       |
 | `BukkitPreSync`           |      ✅     | Called before a player has their data updated from the cache or database, just after login |
 | `BukkitSyncCompleteEvent` |      ❌     | Called once a player has completed their data synchronisation on login successfully        |
