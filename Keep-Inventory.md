@@ -1,4 +1,4 @@
-If your server uses Keep Inventory, in which players keep the contents of their inventory after dying, HuskSync's built-in snapshot-on-death and dead-player synchronisation features can conflict with this.
+If your server uses the `keepInventory` gamerule, where players keep the contents of their inventory after dying, HuskSync's built-in snapshot-on-death and dead-player synchronisation features can cause a conflict leading to synchronisation issues.
 
 To solve this issue, you need to update two settings in your `config.yml` file, as described below.
 
