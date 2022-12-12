@@ -12,6 +12,7 @@
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
 * 📋 [[Event Priorities]]
+* ⚔️ [[Keep Inventory]]
 * 📦 [[API]]
   * 📝 [[UserData API]]
   * ❗ [[API Events]]
