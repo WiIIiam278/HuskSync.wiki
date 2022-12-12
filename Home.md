@@ -15,6 +15,7 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
 * 📋 [[Event Priorities]]
+* ⚔️ [[Keep Inventory]]
 * 📦 [[API]]
   * 📝 [[UserData API]]
   * ❗ [[API Events]]
