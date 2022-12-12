@@ -4,11 +4,11 @@ To solve this issue, you need to update two settings in your `config.yml` file, 
 
 ## Why does this happen?
 HuskSync has some special handling when players die, to account for scenarios where users change servers after death (to prevent item loss).
-* Death state saving&mdash;HuskSync has special logic to save player snapshots *except their inventory* when they change servers while dead. When `keepInventory` is enabled, though, the inventory still contains items, so the snapshot is not saved correctly. This logic is enabled by default.
-* Snapshot creation on death &mdash;HuskSync can create a special snapshot for backup purposes when a player dies, formed by taking their drops and setting this to their inventory. When `keepInventory` is enabled, the player drops are empty, so this creates an inaccurate snapshot. This option is disabled by default.
+* **Death state saving**&mdash;HuskSync has special logic to save player snapshots *except their inventory* when they change servers while dead. When `keepInventory` is enabled, though, the inventory still contains items, so the snapshot is not saved correctly. This logic is enabled by default.
+* **Snapshot creation on death**&mdash;HuskSync can create a special snapshot for backup purposes when a player dies, formed by taking their drops and setting this to their inventory. When `keepInventory` is enabled, the player drops are empty, so this creates an inaccurate snapshot. This option is disabled by default.
 
 ## How can this be fixed?
-You will need to set both the `synchronization.save_on_death` and `synchronization.save_dead_player_inventories` following options to `false` in `config.yml`
+You will need to set both the `synchronization.save_on_death` (which controls making snapshots on death) and `synchronization.save_dead_player_inventories` (which controls whether to sync dead players when they change servers) options to `false` in `config.yml`.
 
 <details>
   <summary>Example in config.yml</summary>
