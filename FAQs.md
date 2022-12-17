@@ -1,6 +1,9 @@
 This page addresses a number of frequently asked questions about the plugin.
 
 ## Frequently Asked Questions
+### What data can be synchronised?
+HuskSync supports synchronising a wide range of different data elements, each of which can be toggled to your liking. Please check out [[Sync Features]] page for a full list.
+
 ### Is Redis required? What is Redis?
 HuskSync requires Redis to operate (for reasons demonstrated below). Redis is an in-memory database server used for caching data at scale and sending messages across a network. You have a Redis server in a similar fashion to the way you have a MySQL database server. If you're using a Minecraft hosting company, you'll want to contact their support and ask if they offer Redis. If you're looking for a host, I have a list of some popular hosts and whether or not they support Redis [available to read here.](https://william278.net/redis-hosts)
 
