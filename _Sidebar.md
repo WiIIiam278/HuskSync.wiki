@@ -9,6 +9,7 @@
 
 ## Documentation
 * 🖥️ [[Commands]]
+* ✅ [[Sync Features]]
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
 * 📋 [[Event Priorities]]
