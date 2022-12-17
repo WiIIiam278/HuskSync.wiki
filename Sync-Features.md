@@ -45,7 +45,7 @@ All synchronisation features, except location synchronising, are enabled by defa
 <details>
   <summary>Example in config.yml</summary>
   
-  ```yml
+  ```yaml
   synchronization:
     # ...
     features:
