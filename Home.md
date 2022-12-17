@@ -12,6 +12,7 @@ Welcome! This is the plugin documentation for HuskSync v2.x+. Please click throu
 
 ## Documentation
 * 🖥️ [[Commands]]
+* ✅ [[Sync Features]]
 * 🟩 [[Plan Hook]]
 * ☂️ [[Dumping UserData]]
 * 📋 [[Event Priorities]]
