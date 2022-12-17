@@ -3,28 +3,30 @@ This page contains a list of the features HuskSync is and isn't able to syncrhon
 You can customise how much data HuskSync saves about a player by [turning each synchronisation feature on or off](#disabling-sync-features). When a synchronisation feature is turned off, HuskSync won't touch that part of a player's profile; in other words, the data they will inherit when changing servers will be read from their player data file on the local server.
 
 ## Feature table
-| Name                      | Description                                                 | Supported |
-|---------------------------|-------------------------------------------------------------|:---------:|
-| Inventories               | Items in player inventories                                 |     ✅     |
-| Ender chests              | Items in ender chests&midast;                               |     ✅     |
-| Health                    | Player health points                                        |     ✅     |
-| Max health                | Player max health points and health scale                   |     ✅     |
-| Hunger                    | Player hunger, saturation & exhaustion                      |     ✅     |
-| Experience                | Player level, experience points & score                     |     ✅     |
-| Potion effects            | Active status effects on players                            |     ✅     |
-| Advancements              | Player advancements, recipes & progress                     |     ✅     |
-| Game modes                | Player's current game mode                                  |     ✅     |
-| Statistics                | Player's in-game stats (ESC -> Statistics)                  |     ✅     |
-| Location                  | Player's current coordinate positon and world&dagger;       |     ✅     |
-| Persistent Data Container | Custom plugin persistent data key map&ddagger;              |     ✅     |
-| Locked maps               | Maps/treasure maps locked in a cartography table            |    ⚠️     |
-| Unlocked maps             | Regular, unlocked maps/treasure maps ([why?](#map-syncing)) |     ❌     |
-| Economy balances          | Vault economy balance. ([why?](#economy-syncing))           |     ❌     |
+✅&mdash;Supported&nbsp; ❌&mdash;Unsupported&nbsp; ⚠️&mdash;Experimental
 
-✅&mdash;Supported ❌&mdash;Unsupported ⚠️&mdash;Experimental
+| Name                      | Description                                                 | Availability |
+|---------------------------|-------------------------------------------------------------|:------------:|
+| Inventories               | Items in player inventories                                 |      ✅       |
+| Ender chests              | Items in ender chests&midast;                               |      ✅       |
+| Health                    | Player health points                                        |      ✅       |
+| Max health                | Player max health points and health scale                   |      ✅       |
+| Hunger                    | Player hunger, saturation & exhaustion                      |      ✅       |
+| Experience                | Player level, experience points & score                     |      ✅       |
+| Potion effects            | Active status effects on players                            |      ✅       |
+| Advancements              | Player advancements, recipes & progress                     |      ✅       |
+| Game modes                | Player's current game mode                                  |      ✅       |
+| Statistics                | Player's in-game stats (ESC -> Statistics)                  |      ✅       |
+| Location                  | Player's current coordinate positon and world&dagger;       |      ✅       |
+| Persistent Data Container | Custom plugin persistent data key map&ddagger;              |      ✅       |
+| Locked maps               | Maps/treasure maps locked in a cartography table            |      ⚠️      |
+| Unlocked maps             | Regular, unlocked maps/treasure maps ([why?](#map-syncing)) |      ❌       |
+| Economy balances          | Vault economy balance. ([why?](#economy-syncing))           |      ❌       |
 
 &midast;Purpur's custom ender chest resizing feature is also supported.
+
 &dagger;This is intended for servers that have mirrorred worlds across instances (such as RPG servers). With this option enabled, players will be placed at the same coordinates when changing servers.
+
 &ddagger;The player [PersistentDataContainer](https://blog.jeff-media.com/persistent-data-container-the-better-alternative-to-nbt-tags/) is a part of the Spigot API that enables plugins to set custom data tags to players, entities & items and have them persist. HuskSync will synchronise this data cross-server. Plugins that use legacy or propietary forms of saving data, such as by modifying NBT directly, may not correctly synchronise.
 
 ### Map syncing
@@ -37,7 +39,7 @@ Although it's a common request, HuskSync doesn't synchronise economy data for a 
 
 I strongly reccommend making use of economy plugins that have cross-server economy balance synchronisation built-in, of which there are a multitude of options available. Please see our [[FAQs]] section for more details on this decision.
 
-## Disabling Sync Features
+## Toggling Sync Features
 All synchronisation features, except location synchronising, are enabled by default. To toggle a feature, navigate to the `features:` section in the `synchronisation:` part of your `config.yml` file, and change the option to `true`/`false` respectively.
 
 <details>
