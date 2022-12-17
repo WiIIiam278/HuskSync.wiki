@@ -7,7 +7,7 @@ You can customise how much data HuskSync saves about a player by [turning each s
 
 | Name                      | Description                                                 | Availability |
 |---------------------------|-------------------------------------------------------------|:------------:|
-| Inventories               | Items in player inventories                                 |      ✅       |
+| Inventories               | Items in player inventories & selected hotbar slot          |      ✅       |
 | Ender chests              | Items in ender chests&midast;                               |      ✅       |
 | Health                    | Player health points                                        |      ✅       |
 | Max health                | Player max health points and health scale                   |      ✅       |
