@@ -9,12 +9,12 @@ Each user data snapshot has:
 - a save cause (why it was created)
 - a flag to indicate if the snapshot has been pinned (preventing it from being rotated)
 
-By default, HuskSync will store 5 user data snapshots about a user (including their latest snapshot). After that, when a new user snapshot is set, the oldest snapshot will automatically be deleted. You can change the number of snapshots to keep by changing the `max_user_data_snapshots` setting in the `config.yml` file (maximum 20, minimum 1).
+By default, HuskSync will store 5 user data snapshots about a user (including their latest snapshot). After that, when a new user snapshot is set, the oldest snapshot will automatically be deleted. You can change the number of snapshots to keep by changing the `max_user_data_snapshots` setting in the `config.yml` file (minimum 1).
 
 Pinned user data snapshots are exempt from being rotated and can only be deleted manually in-game.
 
 ## Viewing user data
-To view a list of a user's snapshots, use `/userdata list <username>`. Their most 20 recent snapshots will be listed from the database, from newest to oldest.
+To view a list of a user's snapshots, use `/userdata list <username>`. Their most recent snapshots will be listed from the database, from newest to oldest. You can click the buttons to navigate through their pages.
 
 [![Data snapshot list](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/data-snapshot-list.png)](#)
 
