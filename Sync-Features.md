@@ -7,27 +7,31 @@ You can customise how much data HuskSync saves about a player by [turning each s
 
 | Name                      | Description                                                 | Availability |
 |---------------------------|-------------------------------------------------------------|:------------:|
-| Inventories               | Items in player inventories & selected hotbar slot          |      ✅       |
-| Ender chests              | Items in ender chests&midast;                               |      ✅       |
-| Health                    | Player health points                                        |      ✅       |
-| Max health                | Player max health points and health scale                   |      ✅       |
-| Hunger                    | Player hunger, saturation & exhaustion                      |      ✅       |
-| Experience                | Player level, experience points & score                     |      ✅       |
-| Potion effects            | Active status effects on players                            |      ✅       |
-| Advancements              | Player advancements, recipes & progress                     |      ✅       |
-| Game modes                | Player's current game mode                                  |      ✅       |
-| Statistics                | Player's in-game stats (ESC -> Statistics)                  |      ✅       |
-| Location                  | Player's current coordinate positon and world&dagger;       |      ✅       |
-| Persistent Data Container | Custom plugin persistent data key map&ddagger;              |      ✅       |
+| Inventories               | Items in player inventories & selected hotbar slot          |      ✅      |
+| Ender chests              | Items in ender chests&midast;                               |      ✅      |
+| Health                    | Player health points                                        |      ✅      |
+| Max health                | Player max health points and health scale                   |      ✅      |
+| Hunger                    | Player hunger, saturation & exhaustion                      |      ✅      |
+| Experience                | Player level, experience points & score                     |      ✅      |
+| Potion effects            | Active status effects on players                            |      ✅      |
+| Advancements              | Player advancements, recipes & progress                     |      ✅      |
+| Game modes                | Player's current game mode                                  |      ✅      |
+| Statistics                | Player's in-game stats (ESC -> Statistics)                  |      ✅      |
+| Location                  | Player's current coordinate positon and world&dagger;       |      ✅      |
+| Persistent Data Container | Custom plugin persistent data key map                       |      ✅      |
 | Locked maps               | Maps/treasure maps locked in a cartography table            |      ⚠️      |
-| Unlocked maps             | Regular, unlocked maps/treasure maps ([why?](#map-syncing)) |      ❌       |
-| Economy balances          | Vault economy balance. ([why?](#economy-syncing))           |      ❌       |
+| Unlocked maps             | Regular, unlocked maps/treasure maps ([why?](#map-syncing)) |      ❌      |
+| Economy balances          | Vault economy balance. ([why?](#economy-syncing))           |      ❌      |
 
 &midast;Purpur's custom ender chest resizing feature is also supported.
 
 &dagger;This is intended for servers that have mirrorred worlds across instances (such as RPG servers). With this option enabled, players will be placed at the same coordinates when changing servers.
 
-&ddagger;The player [PersistentDataContainer](https://blog.jeff-media.com/persistent-data-container-the-better-alternative-to-nbt-tags/) is a part of the Spigot API that enables plugins to set custom data tags to players, entities & items and have them persist. HuskSync will synchronise this data cross-server. Plugins that use legacy or propietary forms of saving data, such as by modifying NBT directly, may not correctly synchronise.
+### PersistentDataContainer tags
+The player [PersistentDataContainer](https://blog.jeff-media.com/persistent-data-container-the-better-alternative-to-nbt-tags/) is a part of the Spigot API that enables plugins to set custom data tags to players, entities & items and have them persist. HuskSync will synchronise this data cross-server. Plugins that use legacy or propietary forms of saving data, such as by modifying NBT directly, may not correctly synchronise.
+
+### Custom enchantments
+Plugins that add custom enchantments by registering them to ItemStacks through setting them via the [EnchantmentStorageMeta](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/meta/EnchantmentStorageMeta.html) will work, but note that the plugin _must_ be lower on the load order than HuskSync; in other words, HuskSync should be on the plugin's `loadbefore:`. This is because Spigot's item serialization API requires that the plugin that registered the enchantment be online to serialize it due to how it reads from the enchantment registry and so if the plugin does not load before (and thus does not shut down after) HuskSync, it won't be able to serialize the custom enchantments in the event of a server shutdown with players online.
 
 ### Map syncing
 Map items are a special case, as their data is not stored in the item itself, but rather in the game world files. In addition to this, their data is dynamic and changes based on the updating of the world, something which can't be tracked across multiple instances. As a result, it's not possible to sync unlocked map items. 
