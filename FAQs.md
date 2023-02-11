@@ -1,20 +1,23 @@
 This page addresses a number of frequently asked questions about the plugin.
 
 ## Frequently Asked Questions
+
 <details>
-<summary>&nbsp;<h3>What data can be synchronised?</h3></summary>
+<summary>&nbsp;<b>What data can be synchronised?</b></summary>
 
 HuskSync supports synchronising a wide range of different data elements, each of which can be toggled to your liking. Please check out the [[Sync Features]] page for a full list.
 
 </details>
+
 <details>
-<summary>&nbsp;<h3>Is Redis required? What is Redis?</h3></summary>
+<summary>&nbsp;<b>Is Redis required? What is Redis?</b></summary>
 
 HuskSync requires Redis to operate (for reasons demonstrated below). Redis is an in-memory database server used for caching data at scale and sending messages across a network. You have a Redis server in a similar fashion to the way you have a MySQL database server. If you're using a Minecraft hosting company, you'll want to contact their support and ask if they offer Redis. If you're looking for a host, I have a list of some popular hosts and whether or not they support Redis [available to read here.](https://william278.net/redis-hosts)
 
 </details>
+
 <details>
-<summary>&nbsp;<h3>How does the plugin synchronise data?</h3></summary>
+<summary>&nbsp;<b>How does the plugin synchronise data?</b></summary>
 
 [![System diagram](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/system-diagram.png)](#)
 
@@ -25,8 +28,9 @@ When a user changes servers, in addition to data being saved to MySQL, it is als
 This approach is able to dramatically improve both synchronisation performance and reliability. A few other techniques are used to optimize this process, such as comrpessing the serialized user data json using Snappy.
 
 </details>
+
 <details>
-<summary>&nbsp;<h3>Why doesn't HuskSync sync player economy balances / support Vault?</h3></summary>
+<summary>&nbsp;<b>Why doesn't HuskSync sync player economy balances / support Vault?</b></summary>
 
 This is a very common request, but there's a good reason why HuskSync does not support this.
 
@@ -39,8 +43,9 @@ This causes all sorts of compatibility issues with unsupported plugins and incre
 As a result, I recommend using an economy plugin (that directly *implements* the Vault API), that works cross-server. XConomy is a popular choice for this, which I have personally had a good experience with in the past.
 
 </details>
+
 <details>
-<summary>&nbsp;<h3>Is this better than MySQLPlayerDataBridge?</h3></summary>
+<summary>&nbsp;<b>Is this better than MySQLPlayerDataBridge?</b></summary>
 
 I can't provide a fair answer to this question! What I can say is that your mileage may vary. The performance improvements offered by HuskSync's synchronisation method will depend on your network environment and the economies of scale that come with your player count.
 
