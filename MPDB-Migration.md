@@ -19,10 +19,10 @@ This guide will walk you through how to migrate from MySQLPlayerDataBridge (MPDB
 - Run `husksync migrate legacy start` to begin the migration process. This may take some time, depending on the amount of data you're migrating.
 
 ### 4. Uninstall MySQLPlayerDataBridge
-- HuskSync will notify in console when migration is complete
+- HuskSync will display a message in console when data migration is complete.
 - Stop all your Spigot servers and remove the MySQLPlayerDataBridge jar from each of them.
 - Start your Spigot servers again.
 
 ### 5. Ensure the migration was successful
-. Verify that the migration went OK by logging in and using the `/userdata list <username>` command to see if the data was imported with the `mpdb migration` cause. 
+- Verify that the migration was successful by logging in and using the `/userdata list <username>` command to see if the data was imported with the `mpdb_migration` cause. 
 - You can delete the old tables in the database if you want. Be careful to make sure you delete the correct ones.
