@@ -1,5 +1,6 @@
 ## Guides
 * 📚 [[Setup]]
+* 📄 [[Config File]]
 * 🔗 [[Troubleshooting]]
 * ↪️ [[Data Rotation]]
 * ↗️ [[Legacy Migration]]
