@@ -73,5 +73,5 @@ softdepend: # Or, use 'depend' here
 
 ### 3. Next steps
 Now that you've got everything ready, you can start doing stuff with the HuskSync API!
-- [[UserData API]]
-- [[API Events]]
+- [[UserData API]] &mdash; Get data snapshots and update current user data
+- [[API Events]] &mdash; Listen to, cancel and modify the result of data synchronization events
