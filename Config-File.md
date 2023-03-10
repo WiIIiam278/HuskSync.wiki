@@ -73,3 +73,6 @@ synchronization:
 ```
 
 </details>
+
+## Messages
+You can customize the plugin locales, too, which are formatted in [MineDown syntax](https://github.com/Phoenix616/MineDown).
