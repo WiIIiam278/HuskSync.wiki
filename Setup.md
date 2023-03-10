@@ -10,7 +10,7 @@ This will walk you through installing HuskSync on your network of Spigot servers
 - Place the plugin jar file in the `/plugins/` directory of each Spigot server.
 - You do not need to install HuskSync as a proxy plugin.
 ### 2. Restart servers
-- Start, then stop every server to let HuskSync generate the config file.
+- Start, then stop every server to let HuskSync generate the [[config file]].
 - HuskSync will throw an error in console and disable itself as it is unable to connect to the database. You haven't set the credentials yet, so this is expected.
 - Advanced users: If you'd prefer, you can just create one config.yml file and create symbolic links in each /plugins/HuskSync/ folder to it to make updating it easier.
 ### 3. Enter MySQL & Redis database credentails
