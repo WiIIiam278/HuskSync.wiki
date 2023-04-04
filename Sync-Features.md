@@ -18,7 +18,7 @@ You can customise how much data HuskSync saves about a player by [turning each s
 | Game modes                | Player's current game mode                                  |      ✅      |
 | Statistics                | Player's in-game stats (ESC -> Statistics)                  |      ✅      |
 | Location                  | Player's current coordinate positon and world&dagger;       |      ✅      |
-| Persistent Data Container | Custom plugin persistent data key map                       |      ✅      |
+| Persistent Data Container | Custom plugin persistent data key map                       |      ⚠️      |
 | Locked maps               | Maps/treasure maps locked in a cartography table            |      ⚠️      |
 | Unlocked maps             | Regular, unlocked maps/treasure maps ([why?](#map-syncing)) |      ❌      |
 | Economy balances          | Vault economy balance. ([why?](#economy-syncing))           |      ❌      |
