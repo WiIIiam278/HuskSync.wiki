@@ -1,12 +1,15 @@
 This page contains the configuration structure for HuskSync.
 
 ## Configuration structure
+
 📁 `plugins/HuskSync/`
-- 📄 `config.yml`: General plugin configuration
-- 📄 `server.yml`: Server ID configuration
-- 📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see [[Translations]])
+
+*   📄 `config.yml`: General plugin configuration
+*   📄 `server.yml`: Server ID configuration
+*   📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see \[\[Translations]])
 
 ## Example files
+
 <details>
 <summary>config.yml</summary>
 

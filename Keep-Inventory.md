@@ -3,11 +3,14 @@ If your server uses the [`keepInventory` game rule](https://minecraft.wiki/w/Kee
 To solve this issue, you will need to adjust three settings in your `config.yml` file, as described below.
 
 ## Why does this happen?
+
 HuskSync has some special handling when players die, to account for scenarios where users change servers after death (to prevent item loss).
-* **Death state saving**&mdash;HuskSync has special logic to save player snapshots *except their inventory* when they change servers while dead. When `keepInventory` is enabled, though, the inventory still contains items, so the snapshot is not saved correctly. This logic is enabled by default.
-* **Snapshot creation on death**&mdash;HuskSync can create a special snapshot for backup purposes when a player dies, formed by taking their drops and setting this to their inventory. When `keepInventory` is enabled, the player drops are empty, so this creates an inaccurate snapshot. This option is disabled by default.
+
+*   **Death state saving**—HuskSync has special logic to save player snapshots *except their inventory* when they change servers while dead. When `keepInventory` is enabled, though, the inventory still contains items, so the snapshot is not saved correctly. This logic is enabled by default.
+*   **Snapshot creation on death**—HuskSync can create a special snapshot for backup purposes when a player dies, formed by taking their drops and setting this to their inventory. When `keepInventory` is enabled, the player drops are empty, so this creates an inaccurate snapshot. This option is disabled by default.
 
 ## How can this be fixed?
+
 You should change the `items_to_save` mode to `ITEMS_TO_KEEP` instead of drops. Also, ensure `save_empty_items` and `sync_dead_players_changing_server` are enabled.
 
 <details>
@@ -27,9 +30,11 @@ You should change the `items_to_save` mode to `ITEMS_TO_KEEP` instead of drops. 
      sync_dead_players_changing_server: true
    #...
 ```
+
 </details>
 
 ## Troubleshooting with custom keepInventory setups
+
 If the above doesn't work for you, you may need to do more things to get this to work properly.
 
 If your server uses an advanced custom setup where some items are kept and others are not through custom plugin logic, you'll need to use the HuskSync API to create a custom hook to update data on the DataSaveEvent when a player changes server *while dead*, transforming their inventory data as appropriate.
